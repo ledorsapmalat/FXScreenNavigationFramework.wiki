@@ -1,4 +1,4 @@
-Welcome to the **FXScreenFlowFramework** wiki!
+Welcome to the **FXScreenFlowFramework** wiki! A JAVA FX Screen Navigation Framework.
 ***
 
 Screen Navigation Framework
